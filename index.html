@@ -1,0 +1,90 @@
+<head>
+.btn:hover{background:#0d47a1}
+<p>Farm Fresh | Hygienic | Trusted by Families</p>
+<a href="#order"><button class="btn">Order Now</button></a>
+</section>
+
+<section id="products">
+<h2>Our Products & Prices</h2>
+<div class="products">
+<div class="card">
+<h3>Fresh Cow Milk</h3>
+<p>High quality pure milk</p>
+<p class="price">₹40 / Litre</p>
+<h3>Fresh bufflo Milk</h3>
+<p>High quality pure milk</p>
+<p class="price">₹60 / Litre</p>
+
+
+</div>
+<div class="card">
+<h3>Curd (Dahi)</h3>
+<p>Thick & creamy</p>
+<p class="price">₹70 / Kg</p>
+</div>
+<div class="card">
+<h3>Paneer</h3>
+<p>Soft & fresh paneer</p>
+<p class="price">₹320 / Kg</p>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Our Dairy Gallery</h2>
+<div class="gallery">
+<img src="" alt="Milk">
+<img src="https://images.unsplash.com/photo-1604908554027-9fbb2dbef674" alt="Cow">
+<img src="https://images.unsplash.com/photo-1604908177522-429b3c7d3c7d" alt="Paneer">
+</div>
+</section>
+
+<section id="order">
+<h2>Place Your Order</h2>
+<div class="order-form">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="text" id="mobile" placeholder="Mobile Number" required>
+<select id="product">
+<option>Fresh Cow Milk</option>
+<option>Fresh bufflo Milk</option>
+<option>Curd (Dahi)</option>
+<option>Paneer</option>
+</select>
+<input type="text" id="quantity" placeholder="Quantity (1 Litre / 500g)" required>
+<button class="btn" onclick="sendOrder()">Confirm Order on WhatsApp</button>
+</div>
+</section>
+
+<section id="payment">
+<h2>UPI Payment</h2>
+<p>You can pay using any UPI App</p>
+<div class="qr-box">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=9049732140@upi&pn=Kalyani%20Milk%20Dairy" alt="UPI QR">
+<p><strong>UPI ID:</strong> 9049732140@upi</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📞 +91 9325332355</p>
+<p>📞 +91 9049732140</p>
+<p>📍 Maharashtra, India</p>
+</section>
+
+<footer>
+© 2026 Kalyani Milk Dairy | All Rights Reserved
+</footer>
+
+<script>
+function sendOrder(){
+var name=document.getElementById("name").value;
+var mobile=document.getElementById("mobile").value;
+var product=document.getElementById("product").value;
+var quantity=document.getElementById("quantity").value;
+var message="Hello Kalyani Milk Dairy,%0AName: "+name+"%0AMobile: "+mobile+"%0AProduct: "+product+"%0AQuantity: "+quantity;
+window.open("https://wa.me/919325332355?text="+message,"_blank");
+}
+</script>
+
+</body>
+</html>
